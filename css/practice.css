@@ -1,0 +1,40 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li{
+    list-style: none;
+    margin-left: 40px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 700;
+}
+
+nav ul{
+    display: flex;
+
+}
+.header{
+    background-color: cadetblue;
+    border-radius: 10px;
+    padding: 10px;
+    color: aliceblue;
+    font-weight: 700;
+}
+ .portfolio{
+    color: coral;
+ }
+ .button:hover{
+    border-radius: 5px;
+    background-color: deepskyblue;
+    border: none;
+    padding: 5px;
+    color: white ;
+ }
+ .hello{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+ }
